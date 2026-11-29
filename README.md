@@ -13,7 +13,7 @@ Conversor de temperatura que funciona direto no navegador. Digite o valor, escol
 
 Não precisa instalar nada. Baixe o projeto e abra o arquivo `index.html` no navegador.
 
-<!-- Se ativar o GitHub Pages neste repositório, coloque aqui o link do site: https://macedo-hub.github.io/convertai/ -->
+<!-- Se ativar o GitHub Pages neste repositório, coloque aqui o link do site: https://macedev-br.github.io/convertai/ -->
 
 ## Feito com
 
@@ -23,4 +23,4 @@ HTML, CSS e JavaScript puro, sem bibliotecas.
 
 Projeto autoral desenvolvido na disciplina de **Física** (julho de 2025), no IFPB Campus Santa Luzia, com orientação do professor George Franco.
 
-**Autores:** Lucas Emanuel Nóbrega de Macêdo ([@macedo-hub](https://github.com/macedo-hub)) e Iasmim Anahí Alves Silva.
+**Autores:** Lucas Emanuel Nóbrega de Macêdo ([@macedev-br](https://github.com/macedev-br)) e Iasmim Anahí Alves Silva.
