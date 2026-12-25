@@ -11,9 +11,7 @@ Conversor de temperatura que funciona direto no navegador. Digite o valor, escol
 
 ## Como usar
 
-Não precisa instalar nada. Baixe o projeto e abra o arquivo `index.html` no navegador.
-
-<!-- Se ativar o GitHub Pages neste repositório, coloque aqui o link do site: https://macedev-br.github.io/convertai/ -->
+Abra em **https://macedev-br.github.io/convertai/**. Também dá para baixar o projeto e abrir o `index.html` no navegador, sem instalar nada.
 
 ## Feito com
 
